@@ -1,7 +1,7 @@
 # Spotter AI - Route & Fuel Optimization API
 
 **Author:** Aman Prajapati  
-**Demonstration Video:** [Loom Video Link]
+**Demonstration Video:** (https://www.loom.com/share/2b7fa34540f64ce6b8b1bbb0649c5ea5)
 
 ---
 
