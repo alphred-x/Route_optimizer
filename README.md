@@ -1,8 +1,6 @@
-# Spotter AI - Route & Fuel Optimization API
+# Route & Fuel Optimization API
 
 **Author:** Aman Prajapati  
-**Demonstration Video:** (https://www.loom.com/share/2b7fa34540f64ce6b8b1bbb0649c5ea5)
-
 ---
 
 ## Technical Overview
@@ -46,8 +44,7 @@ This service is a high-performance Django REST API designed to calculate an opti
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/alphred-x/Spotter.ai_Route_optimizer.git
-   cd Spotter.ai_Route_optimizer
+   
 2. **Set up virtual environment:**
    ```powershell
    python -m venv venv
