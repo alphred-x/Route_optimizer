@@ -44,7 +44,8 @@ This service is a high-performance Django REST API designed to calculate an opti
 
 1. **Clone the repository:**
    ```bash
-   
+   git clone https://github.com/alphred-x/Route_optimizer.git
+   cd Route_optimizer
 2. **Set up virtual environment:**
    ```powershell
    python -m venv venv
