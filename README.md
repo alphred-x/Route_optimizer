@@ -94,4 +94,9 @@ Go to the Body tab, select raw and JSON, then paste:
 
 **Caching:** Cache route and coordinate lookups via Redis to optimize repetitive route queries.
 
-**This code is proprietary and not licensed for commercial use or redistribution.**
+## License and Copyright
+**© 2026 Aman Prajapati. All Rights Reserved.**
+
+This repository is strictly for portfolio and demonstration purposes. The codebase is proprietary and closed-source. You may not copy, download, modify, deploy, or redistribute this code without explicit, written permission from the author. 
+
+Please see the [LICENSE](LICENSE) file for full legal restrictions.
