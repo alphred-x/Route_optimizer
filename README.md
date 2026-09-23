@@ -93,3 +93,5 @@ Go to the Body tab, select raw and JSON, then paste:
 **Spatial Querying:** Implement PostGIS or GeoPandas spatial indexing to query fuel stops strictly within a specific mile buffer radius along the polyline path rather than dataset-wide sorting.
 
 **Caching:** Cache route and coordinate lookups via Redis to optimize repetitive route queries.
+
+##this code is proprietary and not licensed for commercial use or redistribution.##
